@@ -1,1 +1,27 @@
-{"name":"l8-nodebase","version":"1.0.0","description":"ЛР8 Node.js base: os, fs, dotenv, bcrypt, custom modules","main":"index.js","scripts":{"start":"cross-env NODE_ENV=development nodemon index.js","build":"cross-env NODE_ENV=production nodemon index.js","deploy":"cross-env NODE_ENV=domain nodemon index.js","os":"node os/index.js","fs":"node filemanager/demo.js","bcrypt":"node passwords.js","use":"node use.js"},"keywords":[],"author":"Sinyak Andrey","license":"ISC","dependencies":{"bcrypt":"^5.1.1","cross-env":"^7.0.3","dotenv":"^16.4.5"},"devDependencies":{"nodemon":"^3.1.0"},"allowScripts":{"bcrypt@5.1.1":true}}
+{
+  "name": "l8-nodebase",
+  "version": "1.0.0",
+  "description": "ЛР8 Node.js base: os, fs, dotenv, bcrypt, custom modules",
+  "main": "index.js",
+  "scripts": {
+    "start": "cross-env NODE_ENV=development node index.js",
+    "build": "cross-env NODE_ENV=production nodemon index.js",
+    "deploy": "cross-env NODE_ENV=domain nodemon index.js",
+    "os": "node os/index.js",
+    "fs": "node filemanager/demo.js",
+    "bcrypt": "node passwords.js",
+    "use": "node use.js",
+    "dev": "cross-env NODE_ENV=development nodemon index.js"
+  },
+  "keywords": [],
+  "author": "Sinyak Andrey",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
